@@ -15,18 +15,18 @@
     *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
     :root {
-      --bg: #050505;
-      --bg-elevated: #0a0a0a;
-      --surface: #111113;
-      --surface-hover: #18181b;
-      --border: rgba(255, 255, 255, 0.06);
-      --border-subtle: rgba(255, 255, 255, 0.03);
-      --text-primary: #fafafa;
-      --text-secondary: rgba(255, 255, 255, 0.55);
-      --text-tertiary: rgba(255, 255, 255, 0.3);
-      --emerald: #009966;
-      --emerald-dim: rgba(0, 153, 102, 0.15);
-      --emerald-glow: rgba(0, 153, 102, 0.3);
+      --bg: #17171c;
+      --bg-elevated: #1c1c22;
+      --surface: #1e1e25;
+      --surface-hover: #27272f;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-subtle: rgba(255, 255, 255, 0.04);
+      --text-primary: #f8f8fc;
+      --text-secondary: rgba(248, 248, 252, 0.55);
+      --text-tertiary: rgba(248, 248, 252, 0.3);
+      --primary: #6366f1;
+      --primary-dim: rgba(99, 102, 241, 0.15);
+      --primary-glow: rgba(99, 102, 241, 0.25);
       --radius-sm: 12px;
       --radius-md: 20px;
       --radius-lg: 28px;
@@ -68,7 +68,7 @@
       transform: translateX(-50%);
       width: 1200px;
       height: 800px;
-      background: radial-gradient(ellipse, rgba(0, 153, 102, 0.06) 0%, transparent 70%);
+      background: radial-gradient(ellipse, rgba(99, 102, 241, 0.06) 0%, transparent 70%);
       pointer-events: none;
       z-index: 0;
     }
@@ -191,12 +191,12 @@
       align-items: center;
       gap: 8px;
       padding: 6px 16px 6px 8px;
-      background: var(--emerald-dim);
-      border: 1px solid rgba(0, 153, 102, 0.2);
+      background: var(--primary-dim);
+      border: 1px solid rgba(99, 102, 241, 0.2);
       border-radius: 999px;
       font-size: 12px;
       font-weight: 600;
-      color: var(--emerald);
+      color: var(--primary);
       letter-spacing: 0.02em;
       margin-bottom: 32px;
     }
@@ -207,7 +207,7 @@
       justify-content: center;
       width: 20px;
       height: 20px;
-      background: var(--emerald);
+      background: var(--primary);
       border-radius: 50%;
       color: white;
       font-size: 10px;
@@ -224,7 +224,7 @@
 
     .hero h1 em {
       font-style: normal;
-      background: linear-gradient(135deg, var(--emerald), #34d399);
+      background: linear-gradient(135deg, var(--primary), #a5b4fc);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -346,7 +346,7 @@
     }
 
     .terminal-body .prompt {
-      color: var(--emerald);
+      color: var(--primary);
     }
 
     .terminal-body .cmd {
@@ -437,14 +437,14 @@
       width: 40px;
       height: 40px;
       border-radius: 12px;
-      background: var(--emerald-dim);
+      background: var(--primary-dim);
       margin-bottom: 20px;
     }
 
     .bento-card .card-icon svg {
       width: 18px;
       height: 18px;
-      stroke: var(--emerald);
+      stroke: var(--primary);
       fill: none;
       stroke-width: 1.5;
       stroke-linecap: round;
@@ -471,11 +471,11 @@
 
     /* Highlight card */
     .bento-card.highlight .bento-card-inner {
-      background: linear-gradient(135deg, rgba(0, 153, 102, 0.08), rgba(0, 153, 102, 0.02));
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.08), rgba(99, 102, 241, 0.02));
     }
 
     .bento-card.highlight {
-      border-color: rgba(0, 153, 102, 0.15);
+      border-color: rgba(99, 102, 241, 0.2);
     }
 
     /* Code card */
@@ -492,7 +492,7 @@
       overflow-x: auto;
     }
 
-    .code-block .kw { color: var(--emerald); }
+    .code-block .kw { color: var(--primary); }
     .code-block .str { color: #fbbf24; }
     .code-block .comment { color: var(--text-tertiary); }
 
@@ -600,7 +600,7 @@
       user-select: none;
     }
 
-    .install-code-inner .prompt { color: var(--emerald); }
+    .install-code-inner .prompt { color: var(--primary); }
     .install-code-inner .cmd { color: var(--text-primary); }
     .install-code-inner .flag { color: #a78bfa; }
     .install-code-inner .url { color: #38bdf8; }
@@ -609,8 +609,8 @@
     .install-note {
       margin-top: 20px;
       padding: 16px 20px;
-      background: var(--emerald-dim);
-      border: 1px solid rgba(0, 153, 102, 0.15);
+      background: var(--primary-dim);
+      border: 1px solid rgba(99, 102, 241, 0.2);
       border-radius: var(--radius-sm);
       font-size: 13px;
       color: var(--text-secondary);
@@ -657,7 +657,7 @@
     .config-table td:first-child {
       font-family: 'SF Mono', monospace;
       font-size: 12px;
-      color: var(--emerald);
+      color: var(--primary);
     }
 
     .config-table tr:last-child td {
